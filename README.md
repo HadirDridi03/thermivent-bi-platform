@@ -88,7 +88,7 @@ Measures written in **DAX**, with data quality rules applied at model level.
 
 **AI assistant – questions in natural language, answered from the data warehouse (the generated SQL query can be displayed)**
 
-<img src="images/chatbot.png" alt="AI assistant" width="320">
+<img src="chatbot.png" alt="AI assistant" width="320">
 
 **Web application – secure login and user management (roles and dashboard access per user)**
 
