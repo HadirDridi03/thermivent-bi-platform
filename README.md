@@ -84,7 +84,7 @@ Measures written in **DAX**, with data quality rules applied at model level.
 
 **Power BI – Sales dashboard**
 
-![Sales dashboard](images/dashboard-sales.png)
+![Sales dashboard](dashboard-sales.png)
 
 **AI assistant – questions in natural language, answered from the data warehouse (the generated SQL query can be displayed)**
 
@@ -92,9 +92,9 @@ Measures written in **DAX**, with data quality rules applied at model level.
 
 **Web application – secure login and user management (roles and dashboard access per user)**
 
-![Login](images/login.png)
+![Login](login.png)
 
-![User management](images/user-management.png)
+![User management](user-management.png)
 
 ## 🛠️ Tech Stack
 
