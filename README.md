@@ -78,6 +78,24 @@ Measures written in **DAX**, with data quality rules applied at model level.
 - Security: SQL validation to allow read-only queries, topic restriction to business questions
 - Robustness: timeout handling and automatic retry on API errors
 
+## 📸 Screenshots
+
+> Sensitive data (figures, names, e-mails, phone numbers) has been blurred for confidentiality.
+
+**Power BI – Sales dashboard**
+
+![Sales dashboard](images/dashboard-sales.png)
+
+**AI assistant – questions in natural language, answered from the data warehouse (the generated SQL query can be displayed)**
+
+<img src="images/chatbot.png" alt="AI assistant" width="320">
+
+**Web application – secure login and user management (roles and dashboard access per user)**
+
+![Login](images/login.png)
+
+![User management](images/user-management.png)
+
 ## 🛠️ Tech Stack
 
 | Area | Technologies |
